@@ -14,6 +14,29 @@ import { site } from "./site";
  */
 export const research: ResearchItem[] = [
   // =====================================================================
+  //  PROJET DE FIN D’ÉTUDES — interface cerveau-machine (2026)
+  // =====================================================================
+  {
+    slug: "pfe-bci",
+    title: "Projet de fin d’études — interface cerveau-machine par imagerie motrice",
+    period: "2026",
+    affiliation:
+      "Singleverse Soft et INPT · Encadrants : Pr. Mohamed Et-Tolba et M. Mohammed Zahid · noté 17/20",
+    description:
+      "Première étape d’une interface cerveau-machine destinée à contrôler un " +
+      "jeu : distinguer la main gauche de la main droite imaginée, avec du " +
+      "matériel bas coût (OpenBCI Cyton, 8 électrodes sèches). Projet mené de " +
+      "la collecte au temps réel : protocole d’enregistrement, contrôle " +
+      "qualité automatique, puis un modèle riemannien (MDM) recentré par " +
+      "personne. Le problème central est le changement de distribution entre " +
+      "sessions. Test réservé ouvert une seule fois : 61,7 % pour une personne " +
+      "connue (p = 0,046) et 60,0 % pour une personne jamais vue (non " +
+      "significatif). En temps réel, une décision toutes les 0,25 s avec 1,3 à " +
+      "2,0 ms de calcul sans GPU, validée par rejeu de sessions.",
+    tags: ["EEG", "Brain-Computer Interface", "Imagerie motrice", "Géométrie riemannienne", "pyRiemann", "MNE-Python", "BrainFlow", "Temps réel"],
+  },
+
+  // =====================================================================
   //  PROJET DE R&D — réel (INPT, 2024/2025)
   // =====================================================================
   {
