@@ -31,7 +31,7 @@ export function Sidebar() {
       </div>
 
       {/* Contact : toujours visible dans la colonne fixe */}
-      <div id="contact" className="mt-8 lg:mt-6">
+      <div className="mt-8 lg:mt-6">
         <p className="max-w-xs text-sm leading-relaxed text-slate">
           Ouvert à un <span className="text-accent">doctorat</span> ou à un poste
           de <span className="text-accent">ML/AI Engineer</span>.
