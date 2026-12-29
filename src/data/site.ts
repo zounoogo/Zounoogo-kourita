@@ -10,7 +10,7 @@ export const site = {
   /** Nom court affiché en gros dans la sidebar */
   shortName: "Zounoogo Kourita",
   /** Titre / rôle */
-  role: "PhD candidate · ML Engineer",
+  role: "PhD applicant · ML Engineer",
   /** Accroche courte sous le titre */
   tagline:
     "Je conçois des systèmes d’apprentissage automatique, de la recherche au produit.",
