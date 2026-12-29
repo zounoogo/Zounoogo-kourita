@@ -37,7 +37,6 @@ export const site = {
     { label: "À propos", href: "#about" },
     { label: "Recherche", href: "#research" },
     { label: "Développement", href: "#development" },
-    { label: "Contact", href: "#contact" },
   ],
 } as const;
 

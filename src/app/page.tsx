@@ -3,7 +3,7 @@ import { MobileHeader } from "@/components/layout/MobileHeader";
 import { About } from "@/components/sections/About";
 import { Research } from "@/components/sections/Research";
 import { Development } from "@/components/sections/Development";
-import { Contact } from "@/components/sections/Contact";
+import { Footer } from "@/components/layout/Footer";
 
 /**
  * Page unique (one-page). L'ordre des sections suit src/data/site.ts → nav.
@@ -19,7 +19,7 @@ export default function HomePage() {
         <About />
         <Research />
         <Development />
-        <Contact />
+        <Footer />
       </main>
     </div>
   );
