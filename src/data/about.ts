@@ -13,7 +13,7 @@ export const about = {
     "Diplômé du Master <accent>IoT & Big Data</accent> de l’INPT (Rabat, 2026), " +
       "après une licence en mathématiques et informatique. Je m’intéresse à " +
       "l’apprentissage automatique appliqué aux signaux et aux données de " +
-      "capteurs, en particulier aux <accent>interfaces cerveau-machine</accent>.",
+      "capteurs, en particuler aux <accent>interfaces cerveau-machine</accent>.",
     "Je cherche un <accent>doctorat</accent> ou un poste de <accent>ML/AI " +
       "Engineer</accent>. J’aime autant tester une hypothèse avec rigueur que " +
       "mettre un modèle en production, et je publie aussi les résultats qui ne " +

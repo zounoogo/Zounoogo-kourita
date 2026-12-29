@@ -14,11 +14,11 @@ import { site } from "./site";
  */
 export const research: ResearchItem[] = [
   // =====================================================================
-  //  PROJET DE FIN D’ÉTUDES — interface cerveau-machine (2026)
+  //  PROJET DE FIN D’ÉTUDES, interface cerveau-machine (2026)
   // =====================================================================
   {
     slug: "pfe-bci",
-    title: "Projet de fin d’études — interface cerveau-machine par imagerie motrice",
+    title: "Projet de fin d’études : interface cerveau-machine par imagerie motrice",
     period: "2026",
     affiliation:
       "Singleverse Soft et INPT · Encadrants : Pr. Mohamed Et-Tolba et M. Mohammed Zahid · noté 17/20",
@@ -37,27 +37,16 @@ export const research: ResearchItem[] = [
   },
 
   // =====================================================================
-  //  PROJET DE R&D — réel (INPT, 2024/2025)
+  //  PROJET DE R&D, réel (INPT, 2024/2025)
   // =====================================================================
   {
     slug: "edge-pqc-rd",
-    title:
-      "Projet de R&D — IoT Edge Computing & cryptographie post-quantique (Edge PQC)",
-    period: "2024 – 2025",
+    title: "Projet de R&D : edge computing IoT et cryptographie post-quantique",
+    period: "2024 - 2025",
     affiliation:
-      "Projet de Recherche & Développement · Encadrant : Pr. Omar SOUISSI — INPT / ANRT, filière IoT & Big Data",
+      "Projet de Recherche & Développement · Encadrant : Pr. Omar SOUISSI, INPT / ANRT, filière IoT & Big Data",
     description:
-      "Conception, implémentation et évaluation d’une infrastructure de " +
-      "communication IoT sécurisée combinant cryptographie classique et " +
-      "post-quantique (PQC). Architecture à trois niveaux — capteurs simulés " +
-      "(MQTT), passerelle Edge appliquant un chiffrement hybride par message, " +
-      "et serveur central (Flask + SQLite) avec tableau de bord temps réel. " +
-      "L’étude compare classique (AES-256-GCM + RSA-2048-OAEP + ECDSA) et PQC " +
-      "(ML-KEM-768/Kyber + AES-256-GCM + ML-DSA-65/Dilithium) sur la latence, " +
-      "le CPU, la mémoire et la taille des messages. Résultat : compromis net " +
-      "entre efficacité (classique ~0,5 ms, ~1,1 ko) et résilience quantique " +
-      "(PQC ~2–7 ms, ~9,2 ko), et proposition d’une stratégie de migration " +
-      "hybride progressive.",
+      "Comparaison du chiffrement classique et post-quantique (ML-KEM-768, ML-DSA-65) sur une chaîne IoT avec capteurs simulés. Le classique prend environ 0,5 ms et 1,1 ko par message, le post-quantique 2 à 7 ms et 9,2 ko. Je propose une migration hybride et progressive.",
     tags: [
       "Post-Quantum Cryptography",
       "ML-KEM / Kyber",
@@ -81,32 +70,17 @@ export const research: ResearchItem[] = [
   },
 
   // =====================================================================
-  //  PROJET DE RECHERCHE — Quantum Machine Learning pour l'IoT (INPT, S3)
+  //  PROJET DE RECHERCHE, Quantum Machine Learning pour l'IoT (INPT, S3)
   // =====================================================================
   {
     slug: "qml-iot-intrusion-detection",
-    title:
-      "Étude empirique — Quantum Machine Learning pour la détection d'intrusion IoT",
+    title: "Machine learning quantique pour la détection d’intrusion IoT",
     period: "2026",
     affiliation:
-      "Kourita Zounoogo Oussama Mahomet · Encadrant : Hassan El Ghazi — " +
+      "Kourita Zounoogo Oussama Mahomet · Encadrant : Hassan El Ghazi, " +
       "Projet de recherche personnel (Projet S3), INPT, filière IoT & Big Data",
     description:
-      "Revue de littérature (~25 articles, 2020–2026) sur le QML appliqué à la " +
-      "détection d'intrusion réseau en IoT, suivie d'une étude empirique sur le " +
-      "dataset DataSense (CIC IIoT 2025, ~75 000 échantillons, 71 features, " +
-      "détection binaire d'attaque). Un classifieur quantique variationnel " +
-      "(VQC, PennyLane — encodage par angle avec re-upload, 4/6/8 qubits, " +
-      "1 à 3 couches) est comparé à des baselines classiques (Régression " +
-      "logistique, Random Forest) à taille d'échantillon et nombre de features " +
-      "strictement appariés, sur 5 graines aléatoires et avec test de " +
-      "significativité (Welch). Résultat honnête : à cette échelle (simulateur " +
-      "sans bruit, jusqu'à 8 qubits), le Random Forest devance le meilleur VQC " +
-      "de 4 à 5 points de F1 (p < 0,01) ; la profondeur du circuit compte plus " +
-      "que le nombre de qubits, et l'écart ne se referme pas avec plus de " +
-      "données d'entraînement. L'article n'est pas encore publié : seuls le " +
-      "résumé et les auteurs sont diffusés ici ; le manuscrit complet est " +
-      "communiqué sur demande.",
+      "Revue d’environ 25 articles puis étude contrôlée sur le jeu CIC IIoT 2025. À taille d’échantillon égale, la forêt aléatoire dépasse le meilleur classifieur quantique de 4 à 5 points de F1 (p < 0,01), et l’écart ne se referme pas avec plus de données. Manuscrit non publié, disponible sur demmande.",
     abstract:
       "Quantum machine learning is regularly proposed as a way to bring " +
       "accurate intrusion detection to resource-constrained IoT devices. " +
@@ -149,9 +123,9 @@ export const research: ResearchItem[] = [
       // Dépôt privé (code, données, résultats) tant que l'article n'est pas publié.
       // Accès sur demande : e-mail pré-rempli vers l'auteur.
       {
-        label: "Dépôt GitHub privé — accès sur demande",
+        label: "Dépôt GitHub privé, accès sur demande",
         url: `mailto:${site.email}?subject=${encodeURIComponent(
-          "Accès au dépôt GitHub — QML IoT Intrusion Detection",
+          "Accès au dépôt GitHub, QML IoT Intrusion Detection",
         )}&body=${encodeURIComponent(
           "Bonjour,\n\nJe souhaiterais consulter le dépôt GitHub privé du projet " +
             "de recherche QML IoT (VQC vs baselines classiques, dataset DataSense).\n\nMerci,",

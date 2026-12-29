@@ -1,9 +1,9 @@
-# Portfolio — Zounoogo Kourita
+# Portfolio de Zounoogo Kourita
 
 Portfolio personnel one-page (dark theme), inspiré de
 [brittanychiang.com](https://brittanychiang.com/).
 
-**Stack :** Next.js 14 (App Router) · TypeScript · Tailwind CSS · Framer Motion
+Stack : Next.js 14 (App Router) · TypeScript · Tailwind CSS · Framer Motion
 · déploiement Vercel.
 
 ---
@@ -21,8 +21,8 @@ npm run start    # sert le build
 
 ## Où modifier le contenu
 
-Tout le contenu vit dans `src/data/`. **Tu n'as pas besoin de toucher aux
-composants** pour ajouter ou modifier une entrée.
+Tout le contenu vit dans `src/data/`. Tu n'as pas besoin de toucher aux
+composants pour ajouter ou modifier une entrée.
 
 | Fichier | Contenu |
 |---|---|
@@ -43,12 +43,12 @@ Ouvre `src/data/research.ts` et ajoute un objet dans le tableau :
 {
   slug: "identifiant-unique",
   title: "Titre de l'activité",
-  period: "Fév. 2025 – Juin 2025",
-  affiliation: "Encadrant : Pr. X — Institution",
+  period: "Fév. 2025, Juin 2025",
+  affiliation: "Encadrant : Pr. X, Institution",
   description: "Résumé en 2-3 phrases.",
   tags: ["Techno 1", "Mot-clé 2"],
 
-  // PDF optionnel — voir la section « PDF » ci-dessous
+  // PDF optionnel, voir la section « PDF » ci-dessous
   pdfUrl: "/research/mon-rapport.pdf",
   pdfPreview: true,
 
@@ -69,7 +69,7 @@ Ouvre `src/data/projects.ts` et ajoute un objet :
   stack: ["Next.js", "FastAPI", "PostgreSQL"],
   githubUrl: "https://github.com/...",
   demoUrl: "https://...",          // optionnel
-  videoUrl: "/projects/demo.mp4",  // optionnel — voir « Vidéo » ci-dessous
+  videoUrl: "/projects/demo.mp4",  // optionnel, voir « Vidéo » ci-dessous
   featured: true,                  // optionnel : met la carte en avant
 }
 ```
@@ -78,13 +78,13 @@ Ouvre `src/data/projects.ts` et ajoute un objet :
 
 ## PDF (rapports, articles, posters)
 
-Le champ `pdfUrl` accepte **deux formats** :
+Le champ `pdfUrl` accepte deux formats :
 
-1. **Fichier local** — dépose le PDF dans `public/research/` puis :
+1. Fichier local, dépose le PDF dans `public/research/` puis :
    ```ts
    pdfUrl: "/research/mon-rapport.pdf"
    ```
-2. **URL externe (Google Drive)** — utilise le lien de partage au format
+2. URL externe (Google Drive), utilise le lien de partage au format
    `preview` :
    ```ts
    pdfUrl: "https://drive.google.com/file/d/<ID_DU_FICHIER>/preview"
@@ -110,7 +110,7 @@ Le champ `videoUrl` détecte automatiquement le type :
 | `https://vimeo.com/<ID>` | Vignette légère → iframe Vimeo au clic |
 
 Formats de fichier recommandés : `.mp4` (H.264) ou `.webm`. Garde les fichiers
-sous ~10–15 Mo ; au-delà, préfère YouTube/Vimeo ou un lien externe.
+sous ~10 à 15 Mo ; au-delà, préfère YouTube/Vimeo ou un lien externe.
 
 ---
 
@@ -131,11 +131,11 @@ bouton disparaît.
 
 ## Personnaliser l'apparence
 
-- **Couleurs** : `tailwind.config.ts` (section `colors`) et les variables CSS en
+- Couleurs : `tailwind.config.ts` (section `colors`) et les variables CSS en
   haut de `src/app/globals.css`.
-- **Polices** : `src/app/layout.tsx` (`Inter` et `JetBrains_Mono` via
+- Polices : `src/app/layout.tsx` (`Inter` et `JetBrains_Mono` via
   `next/font/google`).
-- **Animations** : `src/components/ui/FadeIn.tsx`.
+- Animations : `src/components/ui/FadeIn.tsx`.
 
 ---
 
