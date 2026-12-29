@@ -27,10 +27,12 @@ export const about = {
   skills: [
     "Python",
     "PyTorch",
+    "TensorFlow",
     "scikit-learn",
     "pandas / NumPy",
     "MNE-Python",
     "SQL",
+    "Spark",
     "FastAPI",
     "Docker",
     "MLflow",
