@@ -80,7 +80,7 @@ export const research: ResearchItem[] = [
       "Kourita Zounoogo Oussama Mahomet · Encadrant : Hassan El Ghazi, " +
       "Projet de recherche personnel (Projet S3), INPT, filière IoT & Big Data",
     description:
-      "Revue d’environ 25 articles puis étude contrôlée sur le jeu CIC IIoT 2025. À taille d’échantillon égale, la forêt aléatoire dépasse le meilleur classifieur quantique de 4 à 5 points de F1 (p < 0,01), et l’écart ne se referme pas avec plus de données. Manuscrit non publié, disponible sur demmande.",
+      "Revue d’environ 25 articles puis étude contrôlée sur le jeu CIC IIoT 2025. À taille d’échantillon égale, la forêt aléatoire dépasse le meilleur classifieur quantique de 4 à 5 points de F1 (p < 0,01), et l’écart ne se referme pas avec plus de données. Manuscrit non publié, disponible sur demande.",
     abstract:
       "Quantum machine learning is regularly proposed as a way to bring " +
       "accurate intrusion detection to resource-constrained IoT devices. " +

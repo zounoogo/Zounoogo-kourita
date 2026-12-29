@@ -70,7 +70,7 @@ export const projects: ProjectItem[] = [
     title: "Application d’expérience P300 : stimuli visuels et marqueurs EEG synchronisés",
     description:
       "Application Python pour une expérience oddball visuelle : configuration " +
-      "de la sesion, essais d’entraînement, blocs de stimuli aléatoires, " +
+      "de la session, essais d’entraînement, blocs de stimuli aléatoires, " +
       "marqueurs envoyés par Lab Streaming Layer pour être alignés avec le " +
       "signal EEG dans LabRecorder, et journal de chaque essai en CSV et JSON.",
     stack: ["Python", "Lab Streaming Layer", "OpenBCI", "EEG", "P300"],
@@ -300,7 +300,7 @@ export const projects: ProjectItem[] = [
     slug: "videosurveillance-blynk",
     title: "Vidéosurveillance simulée avec alertes Blynk",
     description:
-      "Des caméras virtuelles génèrent des évenements. Chaque détection envoie une notification Blynk et s’affiche dans un journal web en Flask. La version étendue gère 4 caméras et plusieurs niveaux de gravité.",
+      "Des caméras virtuelles génèrent des événements. Chaque détection envoie une notification Blynk et s’affiche dans un journal web en Flask. La version étendue gère 4 caméras et plusieurs niveaux de gravité.",
     stack: [
       "Python",
       "Flask",
